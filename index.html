@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    Upload ".ani" files:
+    <input type="file" id="cursor_uploader" accept=".ani" multiple>
+    <div id="preview-container"></div>
+    <div id="match-container"></div>
+</body>
+<script src="loader.js"></script>
+<style>
+    .preview {
+        display: inline-block;
+        padding: 2rem;
+        margin: 0.25rem;
+        border-radius: 1rem;
+        border: rgb(129, 68, 243) solid;
+        position: relative;
+    }
+
+    .preview-delete {
+        position: absolute;
+        top: 0.25rem;
+        right: 0.25rem;
+        border-radius: 1rem;
+        border-color: red;
+        border-style: solid;
+        aspect-ratio: 1;
+        border-width: 0.1px;
+        background-color: rgba(255, 255, 255, 0.455);
+    }
+
+    #match-container>div>* {
+        display: inline-block;
+    }
+
+    #match-container canvas {
+        border: 1px solid black;
+    }
+</style>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js" integrity="sha512-XMVd28F1oH/O71fzwBnV7HucLxVwtxf26XV8P4wPk26EDxuGZ91N8bsOttmnomcCD3CS5ZMRL50H0GgOHvegtg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+</html>

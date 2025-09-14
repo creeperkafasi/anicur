@@ -1,0 +1,3 @@
+[submodule "cursors"]
+	path = cursors
+	url = https://gitlab.freedesktop.org/xorg/data/cursors.git
